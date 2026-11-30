@@ -7,5 +7,5 @@ passlib[bcrypt]>=1.7.4
 # passlib 1.7.4 breaks on bcrypt>=4.1 (reads bcrypt.__about__, then hashes a >72-byte probe)
 bcrypt<4.1
 python-multipart>=0.0.33
-httpx>=0.25.0
+httpx>=0.29.0
 pytest>=9.2.0
