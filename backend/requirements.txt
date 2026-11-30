@@ -3,7 +3,7 @@ uvicorn[standard]>=0.54.0
 sqlalchemy>=2.1.8
 pydantic>=2.14.4
 python-jose[cryptography]>=3.3.0
-passlib[bcrypt]>=1.7.4
+passlib[bcrypt]>=1.9.5
 # passlib 1.7.4 breaks on bcrypt>=4.1 (reads bcrypt.__about__, then hashes a >72-byte probe)
 bcrypt<4.1
 python-multipart>=0.0.33
